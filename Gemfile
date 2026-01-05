@@ -12,7 +12,7 @@ gem "sqlite3", "~> 1.7.3"
 gem "puma", ">= 5.0"
 
 # Auth
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
 
 # API & CORS
 gem "rack-cors"
